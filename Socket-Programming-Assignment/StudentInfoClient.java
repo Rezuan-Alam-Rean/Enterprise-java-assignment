@@ -19,25 +19,25 @@ public class StudentInfoClient {
             for (int i = 1; i <= total; i++) {
                 System.out.println("\nStudent " + i + ":");
 
-                System.out.print("Enter Student ID: ");
+                System.out.print("Enter Student Full ID: ");
                 int id = Integer.parseInt(scanner.nextLine().trim());
 
-                System.out.print("Enter Student Name: ");
+                System.out.print("Enter Student Full Name: ");
                 String name = scanner.nextLine().trim();
 
-                System.out.print("Enter Student Marks: ");
+                System.out.print("Enter Student  Marks: ");
                 int marks = Integer.parseInt(scanner.nextLine().trim());
 
                 writer.println(id + "," + name + "," + marks);
             }
 
             writer.println("END");
-            System.out.println("\nAll student data sent successfully.");
+            System.out.println("\nAll students information sent successfully.");
 
         } catch (IOException e) {
             System.out.println("Client error: " + e.getMessage());
         } catch (NumberFormatException e) {
-            System.out.println("Invalid input. Please enter numeric values for ID, Marks, and count.");
+            System.out.println("Invalid input type. Please enter numeric values for ID and Marks.");
         }
     }
 }
